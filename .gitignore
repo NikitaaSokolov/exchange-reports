@@ -1,0 +1,10 @@
+.env
+service_account.json
+trades.log
+__pycache__/
+*.pyc
+CLAUDE.md
+.claude/
+*.bak.*
+.DS_Store
+fix_last_trade.py
